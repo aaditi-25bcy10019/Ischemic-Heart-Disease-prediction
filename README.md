@@ -133,7 +133,5 @@ Add SHAP for interpretability
 Build Streamlit dashboard
 Deploy as REST API
 
-🎯 Resume Version (2-Line Summary You Can Use)
-
 Cardiovascular Risk Prediction using Logistic Regression
 Built a synthetic population dataset (15k samples) and trained a logistic regression model to predict ischemic heart disease risk, achieving strong ROC-AUC performance and saving model for deployment.
